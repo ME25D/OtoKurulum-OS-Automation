@@ -1,0 +1,29 @@
+{
+  "name": "otokurulum",
+  "productName": "OtoKurulum",
+  "version": "1.0.0",
+  "description": "Akıllı Uygulama Yükleyici",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "pack": "electron-builder --dir",
+    "dist": "electron-builder"
+  },
+  "author": "Senin Adın",
+  "license": "ISC",
+  "devDependencies": {
+    "electron": "^29.0.0",
+    "electron-builder": "^24.9.1"
+  },
+  "build": {
+    "appId": "com.otokurulum.app",
+    "productName": "OtoKurulum",
+    "win": {
+      "target": "nsis",
+      "icon": "icon.ico"
+    },
+    "extraFiles": [
+      "backend.exe"
+    ]
+  }
+}

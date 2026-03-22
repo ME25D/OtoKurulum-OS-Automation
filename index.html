@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OtoKurulum - Akıllı Yükleyici</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard-container">
+        
+        <aside class="sidebar">
+            <div class="brand">
+                <i class="fa-solid fa-folder-open"></i> OtoKurulum
+            </div>
+
+            <div class="menu-baslik">KATEGORİLER</div>
+            
+            <nav class="kategoriler">
+                <button class="kat-btn aktif" data-kat="Tümü">
+                    <i class="fa-solid fa-border-all"></i> Tümü
+                </button>
+                <button class="kat-btn" data-kat="Geliştirme">
+                    <i class="fa-solid fa-code"></i> Yazılım
+                </button>
+                <button class="kat-btn" data-kat="Oyun">
+                    <i class="fa-solid fa-gamepad"></i> Oyun
+                </button>
+                <button class="kat-btn" data-kat="Tarayıcı">
+                    <i class="fa-brands fa-chrome"></i> Tarayıcı
+                </button>
+                <button class="kat-btn" data-kat="İletişim">
+                    <i class="fa-solid fa-headset"></i> İletişim
+                </button>
+                <button class="kat-btn" data-kat="Araçlar">
+                    <i class="fa-solid fa-toolbox"></i> Araçlar
+                </button>
+            </nav>
+            
+            <div class="sidebar-footer">
+                 <div class="mod-switch-container">
+                    <span style="font-size: 13px; color: #e0e0e0; font-weight: 600;">Mod:</span>
+                    <label class="switch">
+                        <input type="checkbox" id="mod-anahtari">
+                        <span class="slider round"></span>
+                    </label>
+                </div>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <header>
+                <h1>Uygulama Mağazası</h1>
+                <div class="user-info">
+                    <i class="fa-solid fa-user-circle"></i> Admin
+                </div>
+            </header>
+
+            <div class="card arama-card">
+                <div class="search-wrapper">
+                    <i class="fa-solid fa-search"></i>
+                    <input type="text" id="arama-kutusu" placeholder="Program veya paket ara...">
+                </div>
+            </div>
+
+            <div class="card liste-card">
+                <div class="card-header">
+                    <h2>Program Listesi</h2>
+                </div>
+                <div id="liste-kutusu"></div>
+            </div>
+
+            <div class="bottom-controls">
+                 <button id="btn-baslat">SEÇİLENLERİ KUR (0)</button>
+                 
+                <div id="progress-container" style="display: none; width: 100%; position: absolute; bottom: 0; left: 0;">
+                    <div class="bar-dis">
+                        <div id="bar-ic" class="bar-ic"></div>
+                    </div>
+                    <p id="durum-yazisi" style="background: rgba(0,0,0,0.7); margin:0; padding: 5px;">Hazırlanıyor...</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
