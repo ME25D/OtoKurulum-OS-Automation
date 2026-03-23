@@ -20,7 +20,7 @@ The architecture separates the frontend UI (Electron.js) from the core OS intera
 
 **1. Clone the Repository:**
 ```bash
-git clone https://github.com/YOUR_USERNAME/otokurulum.git
+git clone https://github.com/ME25D/otokurulum.git
 cd otokurulum
 2. Install Frontend Dependencies:
 
